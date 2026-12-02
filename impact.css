@@ -1,0 +1,934 @@
+/* =========================================================
+   CNS DIGITAL SOLUTIONS
+   IMPACT PAGE
+========================================================= */
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.impact-hero {
+    min-height: 72vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding-top: 90px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #061426 0%,
+            #0b1f3a 55%,
+            #12345d 100%
+        );
+}
+
+.impact-hero::before {
+    content: "";
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    right: -180px;
+    top: -190px;
+    border: 1px solid rgba(212, 175, 55, 0.18);
+    border-radius: 50%;
+}
+
+.impact-hero::after {
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    left: -160px;
+    bottom: -170px;
+    border: 1px solid rgba(212, 175, 55, 0.14);
+    border-radius: 50%;
+}
+
+.impact-hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 75% 35%,
+            rgba(212, 175, 55, 0.16),
+            transparent 35%
+        );
+}
+
+.impact-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+
+.impact-hero-content .section-label {
+    color: #f4d35e;
+}
+
+.impact-hero h1 {
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.08;
+    margin: 20px 0;
+}
+
+.impact-hero h1 span {
+    display: block;
+    color: #f4d35e;
+}
+
+.impact-hero p {
+    max-width: 720px;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 1.05rem;
+    line-height: 1.85;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 32px;
+}
+
+
+/* =========================================================
+   GENERAL HEADINGS
+========================================================= */
+
+.section-heading {
+    max-width: 750px;
+    margin-bottom: 45px;
+}
+
+.section-heading.center {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.section-label {
+    display: inline-block;
+    color: #d4af37;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #0b1f3a;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.2;
+    margin: 12px 0 16px;
+}
+
+.section-heading p {
+    color: #697586;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.impact-intro {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.impact-principles {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.principle-card {
+    position: relative;
+    padding: 35px 28px;
+    background: #ffffff;
+    border: 1px solid #e5e9f0;
+    border-radius: 14px;
+    box-shadow: 0 12px 35px rgba(11, 31, 58, 0.06);
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.principle-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 45px rgba(11, 31, 58, 0.11);
+}
+
+.principle-number {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: rgba(212, 175, 55, 0.2);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+.principle-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    background: #fff8d6;
+    color: #d4af37;
+    font-size: 1.35rem;
+}
+
+.principle-card h3 {
+    color: #0b1f3a;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 10px;
+}
+
+.principle-card p {
+    color: #697586;
+    font-size: 0.9rem;
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   IMPACT AREAS
+========================================================= */
+
+.impact-areas {
+    padding: 100px 0;
+    background: #f7f9fc;
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.impact-card {
+    position: relative;
+    padding: 35px 30px;
+    background: #ffffff;
+    border: 1px solid #e5e9f0;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.impact-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 50px rgba(11, 31, 58, 0.1);
+}
+
+.impact-card.featured {
+    border-color: rgba(212, 175, 55, 0.55);
+}
+
+.impact-card.featured::before {
+    content: "FOCUS AREA";
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 7px 12px;
+    background: #f4d35e;
+    color: #0b1f3a;
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.impact-card-icon {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 22px;
+    border-radius: 13px;
+    background: #0b1f3a;
+    color: #f4d35e;
+    font-size: 1.4rem;
+}
+
+.impact-card-number {
+    position: absolute;
+    right: 25px;
+    top: 25px;
+    color: rgba(11, 31, 58, 0.08);
+    font-family: "Poppins", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.impact-card h3 {
+    color: #0b1f3a;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.impact-card p {
+    color: #697586;
+    font-size: 0.9rem;
+    line-height: 1.75;
+    margin-bottom: 20px;
+}
+
+.impact-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.impact-card li {
+    color: #263244;
+    font-size: 0.83rem;
+}
+
+.impact-card li i {
+    color: #d4af37;
+    margin-right: 7px;
+}
+
+
+/* =========================================================
+   PEOPLE WE SERVE
+========================================================= */
+
+.people-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.people-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.people-card {
+    padding: 30px;
+    background: #f7f9fc;
+    border: 1px solid #e5e9f0;
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+.people-card:hover {
+    transform: translateY(-5px);
+    background: #fffdf3;
+    border-color: rgba(212, 175, 55, 0.35);
+}
+
+.people-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    border-radius: 50%;
+    background: #0b1f3a;
+    color: #f4d35e;
+}
+
+.people-card h3 {
+    color: #0b1f3a;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 8px;
+}
+
+.people-card p {
+    color: #697586;
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   IMPACT MODEL
+========================================================= */
+
+.impact-model {
+    padding: 100px 0;
+    background: #f7f9fc;
+}
+
+.impact-model-wrapper {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.impact-model-content {
+    max-width: 520px;
+}
+
+.impact-model-content h2 {
+    color: #0b1f3a;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.2;
+    margin: 12px 0 18px;
+}
+
+.impact-model-content p {
+    color: #697586;
+    line-height: 1.85;
+    margin-bottom: 25px;
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #0b1f3a;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.text-link i {
+    color: #d4af37;
+    transition: 0.3s ease;
+}
+
+.text-link:hover {
+    color: #d4af37;
+}
+
+.text-link:hover i {
+    transform: translateX(5px);
+}
+
+.impact-model-steps {
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e5e9f0;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(11, 31, 58, 0.07);
+}
+
+.model-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.model-number {
+    min-width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #0b1f3a;
+    color: #f4d35e;
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+.model-step h3 {
+    color: #0b1f3a;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 5px;
+}
+
+.model-step p {
+    color: #697586;
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+.model-line {
+    width: 1px;
+    height: 28px;
+    margin: 8px 0 8px 24px;
+    background: #d4af37;
+    opacity: 0.4;
+}
+
+
+/* =========================================================
+   CHRISTIAN PURPOSE
+========================================================= */
+
+.purpose-section {
+    padding: 0 0 100px;
+    background: #f7f9fc;
+}
+
+.purpose-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px;
+    overflow: hidden;
+    border-radius: 18px;
+    background:
+        linear-gradient(
+            135deg,
+            #061426,
+            #0b1f3a
+        );
+}
+
+.purpose-box::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    right: -150px;
+    top: -150px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 50%;
+}
+
+.purpose-icon {
+    position: relative;
+    z-index: 2;
+    min-width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(212, 175, 55, 0.12);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    color: #f4d35e;
+    font-size: 2.4rem;
+}
+
+.purpose-content {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+}
+
+.purpose-content .section-label {
+    color: #f4d35e;
+}
+
+.purpose-content h2 {
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    line-height: 1.25;
+    margin: 12px 0 18px;
+}
+
+.purpose-content p {
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+
+/* =========================================================
+   FUTURE SECTION
+========================================================= */
+
+.future-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.future-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.future-card {
+    padding: 35px 25px;
+    text-align: center;
+    border: 1px solid #e5e9f0;
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+.future-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(11, 31, 58, 0.09);
+}
+
+.future-card > i {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #fff8d6;
+    color: #d4af37;
+    font-size: 1.4rem;
+}
+
+.future-card h3 {
+    color: #0b1f3a;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 10px;
+}
+
+.future-card p {
+    color: #697586;
+    font-size: 0.87rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.impact-cta {
+    position: relative;
+    padding: 100px 0;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            135deg,
+            #0b1f3a,
+            #12345d
+        );
+}
+
+.impact-cta::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    right: -200px;
+    top: -250px;
+    border: 1px solid rgba(212, 175, 55, 0.18);
+    border-radius: 50%;
+}
+
+.impact-cta-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    text-align: center;
+    margin: auto;
+}
+
+.impact-cta-content .section-label {
+    color: #f4d35e;
+}
+
+.impact-cta-content h2 {
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(2rem, 5vw, 3.3rem);
+    line-height: 1.2;
+    margin: 12px 0 18px;
+}
+
+.impact-cta-content p {
+    color: rgba(255, 255, 255, 0.76);
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+    background: #061426;
+    color: #ffffff;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 50px;
+    padding: 75px 0 55px;
+}
+
+.footer-brand .logo {
+    color: #ffffff;
+}
+
+.footer-brand p {
+    max-width: 390px;
+    color: rgba(255, 255, 255, 0.65);
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-socials a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #0b1f3a;
+    background: #f4d35e;
+    border-color: #f4d35e;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-column h3 {
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 10px;
+}
+
+.footer-column a,
+.footer-column span {
+    color: rgba(255, 255, 255, 0.62);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #f4d35e;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-bottom .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.footer-bottom p {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.78rem;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .impact-principles {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .future-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .impact-model-wrapper {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .impact-model-content {
+        max-width: 100%;
+    }
+
+    .people-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .impact-hero {
+        min-height: 72vh;
+    }
+
+    .impact-hero-content {
+        padding-top: 45px;
+        padding-bottom: 65px;
+    }
+
+    .impact-hero h1 {
+        font-size: 2.4rem;
+    }
+
+    .impact-hero p {
+        font-size: 0.95rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .impact-intro,
+    .impact-areas,
+    .people-section,
+    .impact-model,
+    .future-section,
+    .impact-cta {
+        padding: 75px 0;
+    }
+
+    .purpose-section {
+        padding-bottom: 75px;
+    }
+
+    .impact-principles {
+        grid-template-columns: 1fr;
+    }
+
+    .impact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .people-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .purpose-box {
+        padding: 40px 28px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .purpose-icon {
+        min-width: 75px;
+        width: 75px;
+        height: 75px;
+        font-size: 1.8rem;
+    }
+
+    .future-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .impact-hero h1 {
+        font-size: 2.05rem;
+    }
+
+    .section-heading h2 {
+        font-size: 1.85rem;
+    }
+
+    .principle-card,
+    .impact-card,
+    .people-card {
+        padding: 25px 22px;
+    }
+
+    .impact-model-steps {
+        padding: 25px 20px;
+    }
+
+    .model-step {
+        gap: 14px;
+    }
+
+    .model-number {
+        min-width: 42px;
+        height: 42px;
+    }
+
+    .future-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .purpose-box {
+        padding: 35px 22px;
+    }
+
+    .impact-cta {
+        padding: 75px 0;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cta-buttons .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

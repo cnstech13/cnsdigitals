@@ -1,0 +1,2251 @@
+/* =========================================
+   CNS DIGITAL SOLUTIONS
+   EDUCATION PAGE
+========================================= */
+
+
+/* =========================================
+   VARIABLES
+========================================= */
+
+:root {
+
+    --navy: #0b1f3a;
+    --navy-dark: #061426;
+    --navy-light: #12345d;
+
+    --gold: #d4af37;
+    --gold-light: #f4d35e;
+    --gold-pale: #fff8d6;
+
+    --white: #ffffff;
+    --black: #111111;
+
+    --light: #f7f9fc;
+    --light-gold: #fffdf3;
+
+    --text: #263244;
+    --muted: #697586;
+
+    --border: #e5e9f0;
+
+    --shadow:
+        0 15px 40px rgba(11, 31, 58, 0.10);
+
+    --shadow-heavy:
+        0 20px 60px rgba(11, 31, 58, 0.16);
+
+    --radius: 12px;
+
+    --transition: 0.3s ease;
+
+    --container: 1180px;
+}
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    font-family: "Inter", sans-serif;
+
+    color: var(--text);
+
+    background: var(--white);
+
+    line-height: 1.7;
+
+}
+
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+
+ul {
+
+    list-style: none;
+
+}
+
+
+button {
+
+    font-family: inherit;
+
+}
+
+
+.container {
+
+    width: min(92%, var(--container));
+
+    margin: 0 auto;
+
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.site-header {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+
+    background:
+        rgba(6, 20, 38, 0.96);
+
+    border-bottom:
+        1px solid
+        rgba(255, 255, 255, 0.08);
+
+    transition:
+        background var(--transition),
+        box-shadow var(--transition);
+
+}
+
+
+.site-header.scrolled {
+
+    background:
+        rgba(6, 20, 38, 0.99);
+
+    box-shadow:
+        0 10px 30px
+        rgba(0, 0, 0, 0.20);
+
+}
+
+
+.header-container {
+
+    min-height: 78px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--white);
+
+}
+
+
+.logo-icon {
+
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 10px;
+
+    color: var(--navy);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--gold-pale),
+            var(--gold-light),
+            var(--gold)
+        );
+
+    font-size: 18px;
+
+}
+
+
+.logo-text {
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 20px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+}
+
+
+.logo-text span {
+
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 8px;
+
+    letter-spacing: 1.5px;
+
+    font-weight: 600;
+
+    color: var(--gold-light);
+
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navbar {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+}
+
+
+.nav-link {
+
+    position: relative;
+
+    color:
+        rgba(255, 255, 255, 0.85);
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    padding: 29px 0;
+
+    transition:
+        color var(--transition);
+
+}
+
+
+.nav-link:hover,
+.nav-link.active {
+
+    color: var(--gold-light);
+
+}
+
+
+.nav-link.active::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+
+    bottom: 19px;
+
+    height: 2px;
+
+    background: var(--gold);
+
+}
+
+
+.nav-cta {
+
+    padding:
+        10px
+        18px;
+
+    border:
+        1px solid var(--gold);
+
+    border-radius: 6px;
+
+    color: var(--gold-light);
+
+}
+
+
+.nav-cta.active::after {
+
+    display: none;
+
+}
+
+
+.nav-cta:hover {
+
+    background: var(--gold);
+
+    color: var(--navy);
+
+}
+
+
+/* =========================================
+   MOBILE MENU
+========================================= */
+
+.menu-btn {
+
+    display: none;
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--white);
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================
+   PAGE HERO
+========================================= */
+
+.page-hero {
+
+    position: relative;
+
+    min-height: 680px;
+
+    display: flex;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--navy-dark),
+            var(--navy)
+        );
+
+}
+
+
+.education-shapes {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+
+        radial-gradient(
+            circle at 80% 25%,
+            rgba(212, 175, 55, 0.20),
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at 15% 80%,
+            rgba(244, 211, 94, 0.08),
+            transparent 25%
+        );
+
+}
+
+
+.education-shapes::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 400px;
+    height: 400px;
+
+    right: -180px;
+    bottom: -180px;
+
+    border:
+        1px solid
+        rgba(212, 175, 55, 0.18);
+
+    border-radius: 50%;
+
+}
+
+
+.education-shapes::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 650px;
+    height: 650px;
+
+    right: -300px;
+    bottom: -300px;
+
+    border:
+        1px solid
+        rgba(212, 175, 55, 0.08);
+
+    border-radius: 50%;
+
+}
+
+
+.page-hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    padding-top: 78px;
+
+    max-width: 900px;
+
+}
+
+
+.section-label {
+
+    display: inline-block;
+
+    margin-bottom: 15px;
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+}
+
+
+.page-hero h1 {
+
+    max-width: 850px;
+
+    color: var(--white);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size:
+        clamp(
+            40px,
+            6vw,
+            70px
+        );
+
+    line-height: 1.12;
+
+    margin-bottom: 25px;
+
+}
+
+
+.page-hero h1 span {
+
+    display: block;
+
+    color: var(--gold-light);
+
+}
+
+
+.page-hero p {
+
+    max-width: 720px;
+
+    color:
+        rgba(255, 255, 255, 0.78);
+
+    font-size: 18px;
+
+}
+
+
+.hero-buttons {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 35px;
+
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding:
+        14px
+        24px;
+
+    border-radius: 7px;
+
+    font-weight: 700;
+
+    transition:
+        transform var(--transition),
+        background var(--transition),
+        color var(--transition),
+        border-color var(--transition);
+
+}
+
+
+.btn:hover {
+
+    transform: translateY(-3px);
+
+}
+
+
+.btn-primary {
+
+    background: var(--gold);
+
+    color: var(--navy);
+
+}
+
+
+.btn-primary:hover {
+
+    background: var(--gold-light);
+
+}
+
+
+.btn-outline {
+
+    color: var(--white);
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.4);
+
+}
+
+
+.btn-outline:hover {
+
+    color: var(--gold-light);
+
+    border-color: var(--gold);
+
+}
+
+
+/* =========================================
+   EDUCATION INTRO
+========================================= */
+
+.education-intro {
+
+    padding: 110px 0;
+
+}
+
+
+.education-intro-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        0.9fr;
+
+    align-items: center;
+
+    gap: 80px;
+
+}
+
+
+.education-intro-content {
+
+    max-width: 650px;
+
+}
+
+
+.education-intro-content h2 {
+
+    color: var(--navy);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size:
+        clamp(
+            32px,
+            4vw,
+            48px
+        );
+
+    line-height: 1.2;
+
+    margin-bottom: 25px;
+
+}
+
+
+.education-intro-content > p {
+
+    color: var(--muted);
+
+    margin-bottom: 16px;
+
+}
+
+
+/* =========================================
+   LEARNING POINTS
+========================================= */
+
+.learning-points {
+
+    margin-top: 30px;
+
+    display: grid;
+
+    gap: 15px;
+
+}
+
+
+.learning-point {
+
+    display: flex;
+
+    gap: 15px;
+
+    align-items: flex-start;
+
+}
+
+
+.learning-point > span {
+
+    width: 30px;
+    height: 30px;
+
+    flex-shrink: 0;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: var(--gold-pale);
+
+    color: var(--navy);
+
+    font-size: 12px;
+
+}
+
+
+.learning-point h3 {
+
+    color: var(--navy);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 17px;
+
+}
+
+
+.learning-point p {
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================
+   LEARNING VISUAL
+========================================= */
+
+.learning-visual {
+
+    position: relative;
+
+    min-height: 450px;
+
+}
+
+
+.learning-main {
+
+    position: absolute;
+
+    width: 275px;
+    height: 275px;
+
+    top: 80px;
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    text-align: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--navy),
+            var(--navy-light)
+        );
+
+    color: var(--white);
+
+    box-shadow:
+        0 30px 60px
+        rgba(11, 31, 58, 0.24);
+
+}
+
+
+.learning-main i {
+
+    color: var(--gold-light);
+
+    font-size: 65px;
+
+}
+
+
+.learning-main strong {
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 25px;
+
+}
+
+
+.learning-main span {
+
+    color:
+        rgba(255, 255, 255, 0.65);
+
+    font-size: 12px;
+
+}
+
+
+.floating-learning {
+
+    position: absolute;
+
+    padding:
+        13px
+        17px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    border-radius: 9px;
+
+    background: var(--white);
+
+    color: var(--navy);
+
+    box-shadow: var(--shadow);
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+}
+
+
+.floating-learning i {
+
+    color: var(--gold);
+
+}
+
+
+.card-one {
+
+    top: 25px;
+    left: 0;
+
+}
+
+
+.card-two {
+
+    top: 45px;
+    right: 0;
+
+}
+
+
+.card-three {
+
+    bottom: 45px;
+    left: 5px;
+
+}
+
+
+.card-four {
+
+    bottom: 20px;
+    right: 5px;
+
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.section-heading {
+
+    max-width: 750px;
+
+    margin:
+        0 auto
+        60px;
+
+    text-align: center;
+
+}
+
+
+.section-heading h2 {
+
+    color: var(--navy);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size:
+        clamp(
+            30px,
+            4vw,
+            46px
+        );
+
+    line-height: 1.2;
+
+    margin-bottom: 15px;
+
+}
+
+
+.section-heading p {
+
+    color: var(--muted);
+
+}
+
+
+/* =========================================
+   LEARNING SECTION
+========================================= */
+
+.learning-section {
+
+    padding: 110px 0;
+
+    background: var(--light);
+
+}
+
+
+.learning-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.learning-card {
+
+    position: relative;
+
+    padding: 32px;
+
+    background: var(--white);
+
+    border:
+        1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        border-color var(--transition);
+
+}
+
+
+.learning-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color:
+        rgba(212, 175, 55, 0.55);
+
+    box-shadow: var(--shadow-heavy);
+
+}
+
+
+.learning-card.featured {
+
+    background:
+        linear-gradient(
+            145deg,
+            var(--navy),
+            var(--navy-light)
+        );
+
+}
+
+
+.learning-card.featured h3 {
+
+    color: var(--white);
+
+}
+
+
+.learning-card.featured > p {
+
+    color:
+        rgba(255, 255, 255, 0.70);
+
+}
+
+
+.learning-card.featured li {
+
+    color:
+        rgba(255, 255, 255, 0.82);
+
+}
+
+
+.learning-card.featured .learning-tag {
+
+    color: var(--gold-light);
+
+}
+
+
+.learning-card.featured .learning-link {
+
+    color: var(--gold-light);
+
+}
+
+
+.learning-icon {
+
+    width: 62px;
+    height: 62px;
+
+    display: grid;
+
+    place-items: center;
+
+    margin-bottom: 20px;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--gold-pale),
+            var(--gold-light)
+        );
+
+    color: var(--navy);
+
+    font-size: 24px;
+
+}
+
+
+.learning-tag {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: var(--gold);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.learning-card h3 {
+
+    color: var(--navy);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 22px;
+
+    line-height: 1.25;
+
+    margin-bottom: 12px;
+
+}
+
+
+.learning-card > p {
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    margin-bottom: 22px;
+
+}
+
+
+.learning-card ul {
+
+    margin-bottom: 25px;
+
+}
+
+
+.learning-card li {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 9px;
+
+    color: var(--text);
+
+    font-size: 14px;
+
+}
+
+
+.learning-card li i {
+
+    color: var(--gold);
+
+    margin-top: 6px;
+
+    font-size: 11px;
+
+}
+
+
+.learning-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    color: var(--navy);
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    transition:
+        gap var(--transition),
+        color var(--transition);
+
+}
+
+
+.learning-link:hover {
+
+    gap: 14px;
+
+    color: var(--gold);
+
+}
+
+
+/* =========================================
+   LEARNERS
+========================================= */
+
+.learners-section {
+
+    padding: 110px 0;
+
+}
+
+
+.learner-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.learner-card {
+
+    padding: 30px 25px;
+
+    text-align: center;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: var(--radius);
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition);
+
+}
+
+
+.learner-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: var(--shadow);
+
+}
+
+
+.learner-icon {
+
+    width: 62px;
+    height: 62px;
+
+    display: grid;
+
+    place-items: center;
+
+    margin:
+        0 auto
+        18px;
+
+    border-radius: 50%;
+
+    background: var(--gold-pale);
+
+    color: var(--navy);
+
+    font-size: 23px;
+
+}
+
+
+.learner-card h3 {
+
+    color: var(--navy);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 19px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.learner-card p {
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================
+   EDUCATION PROCESS
+========================================= */
+
+.education-process {
+
+    padding: 0 0 110px;
+
+}
+
+
+.process-box {
+
+    padding: 65px;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--gold-pale),
+            var(--light-gold)
+        );
+
+    border:
+        1px solid
+        rgba(212, 175, 55, 0.30);
+
+}
+
+
+.process-content {
+
+    max-width: 700px;
+
+    margin-bottom: 50px;
+
+}
+
+
+.process-content h2 {
+
+    color: var(--navy);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size:
+        clamp(
+            30px,
+            4vw,
+            45px
+        );
+
+    line-height: 1.2;
+
+    margin-bottom: 15px;
+
+}
+
+
+.process-content p {
+
+    color: var(--muted);
+
+}
+
+
+.method-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.method-item {
+
+    position: relative;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    background:
+        rgba(255, 255, 255, 0.72);
+
+}
+
+
+.method-item > span {
+
+    position: absolute;
+
+    top: 12px;
+    right: 15px;
+
+    color:
+        rgba(11, 31, 58, 0.12);
+
+    font-family: "Poppins", sans-serif;
+
+    font-weight: 800;
+
+}
+
+
+.method-item > i {
+
+    display: inline-block;
+
+    margin-bottom: 15px;
+
+    color: var(--gold);
+
+    font-size: 24px;
+
+}
+
+
+.method-item h3 {
+
+    color: var(--navy);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 18px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.method-item p {
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================
+   LEARNING PATH
+========================================= */
+
+.path-section {
+
+    padding: 110px 0;
+
+    background: var(--light);
+
+}
+
+
+.path {
+
+    position: relative;
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+}
+
+
+.path-line {
+
+    position: absolute;
+
+    top: 30px;
+    bottom: 30px;
+
+    left: 30px;
+
+    width: 2px;
+
+    background:
+        linear-gradient(
+            var(--gold),
+            rgba(212, 175, 55, 0.15)
+        );
+
+}
+
+
+.path-item {
+
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        62px
+        1fr;
+
+    gap: 25px;
+
+    margin-bottom: 35px;
+
+}
+
+
+.path-item:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+.path-number {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 62px;
+    height: 62px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: var(--navy);
+
+    color: var(--gold-light);
+
+    border:
+        4px solid var(--light);
+
+    font-family: "Poppins", sans-serif;
+
+    font-weight: 800;
+
+}
+
+
+.path-content {
+
+    padding:
+        5px 0
+        25px;
+
+}
+
+
+.path-content h3 {
+
+    color: var(--navy);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 22px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.path-content p {
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.education-cta {
+
+    padding: 0 0 110px;
+
+}
+
+
+.cta-box {
+
+    padding: 75px 30px;
+
+    text-align: center;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--navy-dark),
+            var(--navy)
+        );
+
+}
+
+
+.cta-box .section-label {
+
+    color: var(--gold-light);
+
+}
+
+
+.cta-box h2 {
+
+    color: var(--white);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size:
+        clamp(
+            32px,
+            5vw,
+            52px
+        );
+
+    line-height: 1.2;
+
+    margin-bottom: 15px;
+
+}
+
+
+.cta-box > p {
+
+    max-width: 650px;
+
+    margin:
+        0 auto
+        30px;
+
+    color:
+        rgba(255, 255, 255, 0.70);
+
+}
+
+
+.cta-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.site-footer {
+
+    background: var(--navy-dark);
+
+    color:
+        rgba(255, 255, 255, 0.70);
+
+}
+
+
+.footer-grid {
+
+    padding:
+        75px 0
+        60px;
+
+    display: grid;
+
+    grid-template-columns:
+        1.7fr
+        1fr
+        1fr
+        1fr;
+
+    gap: 45px;
+
+}
+
+
+.footer-logo {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--white);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 20px;
+
+    font-weight: 800;
+
+}
+
+
+.footer-logo-icon {
+
+    width: 40px;
+    height: 40px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 9px;
+
+    background: var(--gold);
+
+    color: var(--navy);
+
+}
+
+
+.footer-logo small {
+
+    display: block;
+
+    color: var(--gold-light);
+
+    font-size: 8px;
+
+    letter-spacing: 1.4px;
+
+}
+
+
+.footer-brand > p {
+
+    max-width: 350px;
+
+    margin:
+        20px 0;
+
+    font-size: 14px;
+
+}
+
+
+.footer-socials {
+
+    display: flex;
+
+    gap: 10px;
+
+}
+
+
+.footer-socials a {
+
+    width: 38px;
+    height: 38px;
+
+    display: grid;
+
+    place-items: center;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.15);
+
+    border-radius: 7px;
+
+    transition: var(--transition);
+
+}
+
+
+.footer-socials a:hover {
+
+    background: var(--gold);
+
+    color: var(--navy);
+
+    border-color: var(--gold);
+
+}
+
+
+.footer-column {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+
+.footer-column h3 {
+
+    color: var(--white);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 16px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.footer-column a,
+.footer-column span {
+
+    font-size: 14px;
+
+    transition:
+        color var(--transition);
+
+}
+
+
+.footer-column a:hover {
+
+    color: var(--gold-light);
+
+}
+
+
+.footer-bottom {
+
+    border-top:
+        1px solid
+        rgba(255, 255, 255, 0.08);
+
+}
+
+
+.footer-bottom .container {
+
+    min-height: 65px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .navbar {
+        gap: 15px;
+    }
+
+
+    .nav-link {
+        font-size: 13px;
+    }
+
+
+    .education-intro-grid {
+
+        gap: 45px;
+
+    }
+
+
+    .learner-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .method-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .menu-btn {
+
+        display: block;
+
+    }
+
+
+    .navbar {
+
+        position: absolute;
+
+        top: 78px;
+
+        right: 4%;
+
+        width: min(320px, 90%);
+
+        padding: 20px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 5px;
+
+        background: var(--navy-dark);
+
+        border:
+            1px solid
+            rgba(255, 255, 255, 0.10);
+
+        border-radius: 10px;
+
+        box-shadow: var(--shadow-heavy);
+
+        opacity: 0;
+
+        visibility: hidden;
+
+        transform:
+            translateY(-10px);
+
+        transition:
+            opacity var(--transition),
+            visibility var(--transition),
+            transform var(--transition);
+
+    }
+
+
+    .navbar.active {
+
+        opacity: 1;
+
+        visibility: visible;
+
+        transform:
+            translateY(0);
+
+    }
+
+
+    .nav-link {
+
+        padding: 13px 12px;
+
+    }
+
+
+    .nav-link.active::after {
+
+        display: none;
+
+    }
+
+
+    .nav-cta {
+
+        text-align: center;
+
+        margin-top: 5px;
+
+    }
+
+
+    .education-intro-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .education-intro-content {
+
+        max-width: none;
+
+    }
+
+
+    .learning-visual {
+
+        max-width: 600px;
+
+        width: 100%;
+
+        margin: auto;
+
+    }
+
+
+    .learning-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .process-box {
+
+        padding: 50px 30px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .page-hero {
+
+        min-height: 600px;
+
+    }
+
+
+    .page-hero h1 {
+
+        font-size: 40px;
+
+    }
+
+
+    .page-hero p {
+
+        font-size: 16px;
+
+    }
+
+
+    .education-intro,
+    .learning-section,
+    .learners-section,
+    .path-section {
+
+        padding: 80px 0;
+
+    }
+
+
+    .hero-buttons {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+
+    .hero-buttons .btn {
+
+        width: 100%;
+
+    }
+
+
+    .learning-main {
+
+        width: 225px;
+        height: 225px;
+
+    }
+
+
+    .learning-main i {
+
+        font-size: 50px;
+
+    }
+
+
+    .floating-learning {
+
+        padding: 10px 12px;
+
+        font-size: 11px;
+
+    }
+
+
+    .card-one {
+
+        left: 0;
+
+    }
+
+
+    .card-two {
+
+        right: 0;
+
+    }
+
+
+    .card-three {
+
+        left: 0;
+
+    }
+
+
+    .card-four {
+
+        right: 0;
+
+    }
+
+
+    .learner-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .method-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .process-box {
+
+        padding: 40px 20px;
+
+    }
+
+
+    .path-line {
+
+        left: 25px;
+
+    }
+
+
+    .path-item {
+
+        grid-template-columns:
+            52px
+            1fr;
+
+        gap: 18px;
+
+    }
+
+
+    .path-number {
+
+        width: 52px;
+        height: 52px;
+
+    }
+
+
+    .cta-box {
+
+        padding:
+            60px 20px;
+
+    }
+
+
+    .footer-grid {
+
+        grid-template-columns: 1fr;
+
+        padding:
+            60px 0
+            45px;
+
+    }
+
+
+    .footer-bottom .container {
+
+        padding: 20px 0;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+}
+
+
+@media (max-width: 420px) {
+
+    .logo-text {
+
+        font-size: 17px;
+
+    }
+
+
+    .logo-icon {
+
+        width: 38px;
+        height: 38px;
+
+    }
+
+
+    .page-hero h1 {
+
+        font-size: 34px;
+
+    }
+
+
+    .learning-visual {
+
+        min-height: 380px;
+
+    }
+
+
+    .learning-main {
+
+        top: 70px;
+
+        width: 195px;
+        height: 195px;
+
+    }
+
+
+    .floating-learning {
+
+        padding: 9px 10px;
+
+        font-size: 10px;
+
+    }
+
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    max-height: 55px;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 700px) {
+    .logo img {
+        width: 125px;
+        max-height: 45px;
+    }
+}
+
+@media (max-width: 420px) {
+    .logo img {
+        width: 110px;
+        max-height: 40px;
+    }
+}
